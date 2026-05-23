@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サービス | アクティヴィテージ株式会社</title>
+<meta name="description" content="アクティヴィテージの2つのサービス。BukatsuHELP（部活動支援）とTempoHELP（店舗コンサルティング）。">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #FF6B60;
+    --rose-light: #fff0ef;
+    --rose-dark: #d94f45;
+    --white: #ffffff;
+    --gray-50: #fafafa;
+    --gray-100: #f4f4f4;
+    --gray-200: #e8e8e8;
+    --gray-500: #9a9a9a;
+    --gray-700: #4a4a4a;
+    --gray-900: #1a1a1a;
+    --font: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
+    --nav-h: 60px;
+    --px: clamp(1rem, 5vw, 2rem);
+    --max-w: 1100px;
+  }
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font); color: var(--gray-900); background: var(--white); line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    height: var(--nav-h);
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--gray-200);
+    padding: 0 var(--px);
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo img { height: 28px; }
+  .nav-links { display: flex; gap: clamp(1rem, 3vw, 2rem); list-style: none; align-items: center; }
+  .nav-links a { color: var(--gray-700); font-size: 0.875rem; letter-spacing: 0.03em; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--rose); }
+  .nav-cta { background: var(--rose) !important; color: var(--white) !important; padding: 0.45rem 1.1rem; border-radius: 24px; font-size: 0.8rem !important; transition: background 0.2s !important; }
+  .nav-cta:hover { background: var(--rose-dark) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; border: none; background: none; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--gray-900); transition: transform 0.3s, opacity 0.3s; }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mobile-menu { display: none; position: fixed; top: var(--nav-h); left: 0; right: 0; background: var(--white); border-bottom: 1px solid var(--gray-200); padding: 1.5rem var(--px); z-index: 190; flex-direction: column; gap: 0; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: var(--gray-700); font-size: 1rem; padding: 0.9rem 0; border-bottom: 1px solid var(--gray-100); letter-spacing: 0.03em; transition: color 0.2s; }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu a:hover { color: var(--rose); }
+  .mobile-menu .m-cta { margin-top: 1rem; background: var(--rose); color: var(--white) !important; text-align: center; border-radius: 28px; padding: 0.75rem 1.5rem !important; border-bottom: none !important; }
+
+  /* PAGE HEADER */
+  .page-header {
+    padding: calc(var(--nav-h) + 4rem) var(--px) 3.5rem;
+    background: linear-gradient(150deg, var(--white) 55%, var(--rose-light) 100%);
+  }
+  .page-header-inner { max-width: var(--max-w); margin: 0 auto; }
+  .breadcrumb { font-size: 0.75rem; color: var(--gray-500); margin-bottom: 1rem; display: flex; gap: 0.4rem; align-items: center; }
+  .breadcrumb a { color: var(--gray-500); transition: color 0.2s; }
+  .breadcrumb a:hover { color: var(--rose); }
+  .page-label { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.6rem; }
+  .page-title { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 1rem; }
+  .page-lead { font-size: clamp(0.9rem, 2vw, 1rem); color: var(--gray-700); line-height: 1.85; max-width: 540px; }
+
+  /* SERVICE SECTION */
+  .service-section { padding: clamp(3.5rem, 8vw, 6rem) var(--px); }
+  .service-section:nth-child(even) { background: var(--gray-50); }
+  .service-inner { max-width: var(--max-w); margin: 0 auto; }
+  .service-header { display: flex; align-items: flex-start; gap: 1.5rem; margin-bottom: 3rem; flex-wrap: wrap; }
+  .service-icon-lg {
+    width: 72px; height: 72px; flex-shrink: 0;
+    background: var(--rose-light); border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem;
+  }
+  .service-header-text {}
+  .service-brand { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.4rem; }
+  .service-title { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 0.6rem; }
+  .service-desc { font-size: clamp(0.9rem, 2vw, 1rem); color: var(--gray-700); line-height: 1.85; max-width: 600px; }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 1rem; margin-top: 2.5rem;
+  }
+  .feature-item {
+    background: var(--white); border: 1px solid var(--gray-200);
+    border-radius: 12px; padding: 1.5rem 1.25rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .service-section:nth-child(even) .feature-item { background: var(--white); }
+  .feature-item:hover { border-color: var(--rose); box-shadow: 0 8px 24px rgba(255,107,96,0.08); }
+  .feature-num { font-size: 0.72rem; letter-spacing: 0.1em; color: var(--rose); margin-bottom: 0.6rem; }
+  .feature-item h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .feature-item p { font-size: 0.82rem; color: var(--gray-500); line-height: 1.75; }
+
+  .target-box {
+    margin-top: 2.5rem;
+    background: var(--rose-light); border-radius: 12px;
+    padding: 1.5rem 1.75rem;
+    display: flex; align-items: flex-start; gap: 1rem; flex-wrap: wrap;
+  }
+  .target-label { font-size: 0.72rem; letter-spacing: 0.1em; color: var(--rose); text-transform: uppercase; flex-shrink: 0; padding-top: 0.15rem; }
+  .target-list { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+  .target-tag { background: var(--white); border: 1px solid rgba(255,107,96,0.25); border-radius: 20px; padding: 0.3rem 0.9rem; font-size: 0.82rem; color: var(--gray-700); }
+
+  /* CTA */
+  .cta-section { background: var(--rose); padding: clamp(3rem, 7vw, 5rem) var(--px); text-align: center; }
+  .cta-section h2 { font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 700; color: var(--white); margin-bottom: 1rem; letter-spacing: -0.01em; }
+  .cta-section p { font-size: clamp(0.875rem, 2vw, 1rem); color: rgba(255,255,255,0.85); margin-bottom: 2rem; line-height: 1.8; }
+  .btn-white { display: inline-block; background: var(--white); color: var(--rose); padding: 0.85rem 2.2rem; border-radius: 32px; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.04em; transition: transform 0.2s, box-shadow 0.2s; }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+
+  footer { background: var(--gray-900); padding: clamp(2.5rem, 6vw, 3.5rem) var(--px) 1.75rem; }
+  .footer-inner { max-width: var(--max-w); margin: 0 auto; }
+  .footer-top { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 4rem); padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.07); margin-bottom: 1.5rem; align-items: start; }
+  .footer-logo img { height: 24px; filter: brightness(0) invert(1); opacity: 0.75; margin-bottom: 0.75rem; }
+  .footer-logo p { font-size: 0.78rem; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 240px; }
+  .footer-links { display: flex; gap: clamp(1.5rem, 4vw, 3rem); }
+  .footer-col h4 { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 0.85rem; }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 0.5rem; }
+  .footer-col a { color: rgba(255,255,255,0.55); font-size: 0.85rem; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--rose); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-size: 0.75rem; color: rgba(255,255,255,0.35); }
+
+  .fade-in { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-links { flex-wrap: wrap; gap: 1.5rem; }
+  }
+  @media (max-width: 480px) {
+    .service-icon-lg { width: 56px; height: 56px; font-size: 1.5rem; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="logo.png" alt="activitage"></a>
+  <ul class="nav-links">
+    <li><a href="services.html" class="active">サービス</a></li>
+    <li><a href="company.html">会社概要</a></li>
+    <li><a href="ir/epub/index.html">電子公告</a></li>
+    <li><a href="company.html#contact" class="nav-cta">お問い合わせ</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="services.html">サービス</a>
+  <a href="company.html">会社概要</a>
+  <a href="ir/epub/index.html">電子公告</a>
+  <a href="company.html#contact" class="m-cta">お問い合わせ</a>
+</div>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="breadcrumb"><a href="index.html">HOME</a> <span>›</span> <span>サービス</span></div>
+    <p class="page-label">Services</p>
+    <h1 class="page-title">2つの領域で、<br>現場を支えます。</h1>
+    <p class="page-lead">スポーツと店舗という異なるフィールドで、それぞれの現場に寄り添った支援を提供します。</p>
+  </div>
+</div>
+
+<!-- BukatsuHELP -->
+<section class="service-section" id="bukatsu">
+  <div class="service-inner">
+    <div class="service-header fade-in">
+      <div class="service-icon-lg">🏀</div>
+      <div class="service-header-text">
+        <p class="service-brand">BukatsuHELP</p>
+        <h2 class="service-title">部活動支援</h2>
+        <p class="service-desc">部活動の地域移行が加速する中、学校・地域・保護者の三者をつなぎ、子どもたちが安心して活動できる環境をつくります。外部コーチ派遣から運営全体のサポートまで、現場のニーズに合わせて柔軟に対応します。</p>
+      </div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item fade-in">
+        <p class="feature-num">01</p>
+        <h4>外部コーチ派遣</h4>
+        <p>資格・実績を持つ指導者を学校・クラブへ派遣。安全で質の高い指導環境を整えます。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.08s">
+        <p class="feature-num">02</p>
+        <h4>クラブ運営支援</h4>
+        <p>地域型スポーツクラブの立ち上げ・運営を包括的にサポート。事務局機能も担います。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.16s">
+        <p class="feature-num">03</p>
+        <h4>スクール運営</h4>
+        <p>バスケットボールをはじめとしたスポーツスクールの企画・運営。定期教室から合宿まで対応します。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.24s">
+        <p class="feature-num">04</p>
+        <h4>行政・学校連携</h4>
+        <p>部活動地域移行に関わる行政・学校との調整・企画立案を支援します。</p>
+      </div>
+    </div>
+    <div class="target-box fade-in">
+      <span class="target-label">対象</span>
+      <div class="target-list">
+        <span class="target-tag">中学校・高校</span>
+        <span class="target-tag">地域スポーツクラブ</span>
+        <span class="target-tag">市区町村・教育委員会</span>
+        <span class="target-tag">保護者会・PTA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TempoHELP -->
+<section class="service-section" id="tempo">
+  <div class="service-inner">
+    <div class="service-header fade-in">
+      <div class="service-icon-lg">🏪</div>
+      <div class="service-header-text">
+        <p class="service-brand">TempoHELP</p>
+        <h2 class="service-title">店舗コンサルティング</h2>
+        <p class="service-desc">「開きたい店がある」「売上を伸ばしたい」「集客に悩んでいる」——そんなオーナーの声に、企画・プロデュース・マーケティングの三位一体で応えます。現場に入り込み、数字と感覚の両面から改善を積み重ねます。</p>
+      </div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item fade-in">
+        <p class="feature-num">01</p>
+        <h4>開業・出店支援</h4>
+        <p>コンセプト設計から物件選定、内装監修、オープン準備まで一貫してサポートします。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.08s">
+        <p class="feature-num">02</p>
+        <h4>集客・販促企画</h4>
+        <p>SNS・Web・チラシ・イベントなど、店舗特性に合わせた集客施策を立案・実行します。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.16s">
+        <p class="feature-num">03</p>
+        <h4>店舗運営改善</h4>
+        <p>オペレーション・スタッフ教育・メニュー構成など、収益改善に直結する課題に取り組みます。</p>
+      </div>
+      <div class="feature-item fade-in" style="transition-delay:0.24s">
+        <p class="feature-num">04</p>
+        <h4>ブランディング</h4>
+        <p>店名・ロゴ・世界観の設計から、SNSアカウント運用支援まで対応します。</p>
+      </div>
+    </div>
+    <div class="target-box fade-in">
+      <span class="target-label">対象</span>
+      <div class="target-list">
+        <span class="target-tag">飲食店・カフェ</span>
+        <span class="target-tag">小売・雑貨店</span>
+        <span class="target-tag">美容・リラクゼーション</span>
+        <span class="target-tag">開業予定の個人・法人</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-section">
+  <h2>まずは、お気軽にご相談ください。</h2>
+  <p>サービス内容・料金・対応エリアについて、個別にご説明します。<br>お問い合わせはメールにて受け付けております。</p>
+  <a href="company.html#contact" class="btn-white">お問い合わせはこちら</a>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="logo.png" alt="activitage">
+        <p>活動が集まる場所を、地域につくる。<br>さいたま市大宮区より、全国へ。</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#bukatsu">BukatsuHELP</a></li>
+            <li><a href="services.html#tempo">TempoHELP</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="ir/epub/index.html">電子公告</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Activitage Inc. All rights reserved.</p>
+      <p>さいたま市大宮区桜木町2丁目3番地 大宮マルイ7階</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); mobileMenu.classList.toggle('open'); });
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('open'); mobileMenu.classList.remove('open'); }));
+const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

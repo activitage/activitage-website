@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>第1期 貸借対照表 | アクティヴィテージ株式会社</title>
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #FF6B60; --rose-light: #fff0ef; --rose-dark: #d94f45;
+    --white: #ffffff; --gray-50: #fafafa; --gray-200: #e8e8e8;
+    --gray-500: #9a9a9a; --gray-700: #4a4a4a; --gray-900: #1a1a1a;
+    --font: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
+    --nav-h: 60px; --px: clamp(1rem, 5vw, 2rem); --max-w: 860px;
+  }
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--font); color: var(--gray-900); background: var(--white); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { text-decoration: none; }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: var(--nav-h); background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--gray-200); padding: 0 var(--px); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .nav-logo img { height: 28px; }
+  .nav-right { display: flex; align-items: center; gap: 1.5rem; }
+  .nav-back { font-size: 0.82rem; color: var(--gray-500); display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s; white-space: nowrap; }
+  .nav-back:hover { color: var(--rose); }
+
+  .page-wrap { max-width: var(--max-w); margin: 0 auto; padding: calc(var(--nav-h) + 3rem) var(--px) 5rem; }
+
+  .breadcrumb { font-size: 0.75rem; color: var(--gray-500); margin-bottom: 1.5rem; display: flex; gap: 0.4rem; align-items: center; flex-wrap: wrap; }
+  .breadcrumb a { color: var(--gray-500); transition: color 0.2s; }
+  .breadcrumb a:hover { color: var(--rose); }
+
+  .pub-header { margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 2px solid var(--gray-900); }
+  .pub-label { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.5rem; }
+  .pub-title { font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.5rem; }
+  .pub-meta { font-size: 0.85rem; color: var(--gray-500); }
+
+  .bs-section { margin-bottom: 2.5rem; }
+  .bs-section-title { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; color: var(--gray-700); padding: 0.5rem 0.75rem; background: var(--gray-50); border-left: 3px solid var(--rose); margin-bottom: 0; }
+  .bs-table { width: 100%; border-collapse: collapse; font-size: clamp(0.8rem, 2vw, 0.9rem); }
+  .bs-table th { text-align: left; padding: 0.6rem 0.75rem; font-weight: 500; color: var(--gray-700); background: var(--gray-50); border-bottom: 1px solid var(--gray-200); }
+  .bs-table th:last-child { text-align: right; white-space: nowrap; }
+  .bs-table td { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--gray-200); }
+  .bs-table td:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .bs-table .indent1 td:first-child { padding-left: 1.75rem; font-size: 0.88em; color: var(--gray-700); }
+  .bs-table .indent2 td:first-child { padding-left: 3rem; font-size: 0.85em; color: var(--gray-500); }
+  .bs-table .subtotal td { font-weight: 500; background: var(--gray-50); }
+  .bs-table .total td { font-weight: 700; background: var(--gray-900); color: var(--white); }
+  .negative { color: #c0392b !important; }
+
+  .legal-note { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--gray-200); font-size: 0.78rem; color: var(--gray-500); line-height: 1.85; }
+  .legal-note p + p { margin-top: 0.4rem; }
+
+  footer { background: var(--gray-900); padding: 1.75rem var(--px); }
+  .footer-bottom { max-width: var(--max-w); margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; font-size: 0.75rem; color: rgba(255,255,255,0.35); }
+
+  @media (max-width: 480px) {
+    .bs-table .indent1 td:first-child { padding-left: 1.25rem; }
+    .bs-table .indent2 td:first-child { padding-left: 2rem; }
+    .footer-bottom { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="../../index.html"><img src="../../logo.png" alt="activitage"></a>
+  <div class="nav-right">
+    <a class="nav-back" href="bs.html">← 年度一覧へ戻る</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <div class="breadcrumb">
+    <a href="../../index.html">HOME</a> <span>›</span>
+    <a href="bs.html">電子公告</a> <span>›</span>
+    <span>第1期 貸借対照表</span>
+  </div>
+
+  <div class="pub-header">
+    <p class="pub-label">第1期　Electronic Public Notice</p>
+    <h1 class="pub-title">貸借対照表</h1>
+    <p class="pub-meta">アクティヴィテージ株式会社　／　令和8年3月31日現在　／　単位：円</p>
+  </div>
+
+  <div class="bs-section">
+    <div class="bs-section-title">資産の部</div>
+    <table class="bs-table">
+      <tr><th>科目</th><th>金額</th></tr>
+      <tr class="subtotal"><td>【流動資産】</td><td>2,248,706</td></tr>
+      <tr class="indent1"><td>現金及び預金</td><td>2,211,426</td></tr>
+      <tr class="indent1"><td>売掛金</td><td>37,280</td></tr>
+      <tr class="subtotal"><td>【繰延資産】</td><td>322,850</td></tr>
+      <tr class="indent1"><td>創立費</td><td>322,850</td></tr>
+      <tr class="total"><td>資産の部合計</td><td>2,571,556</td></tr>
+    </table>
+  </div>
+
+  <div class="bs-section">
+    <div class="bs-section-title">負債の部</div>
+    <table class="bs-table">
+      <tr><th>科目</th><th>金額</th></tr>
+      <tr class="subtotal"><td>【流動負債】</td><td>533,902</td></tr>
+      <tr class="indent1"><td>未払費用</td><td>100,353</td></tr>
+      <tr class="indent1"><td>預り金</td><td>29,056</td></tr>
+      <tr class="indent1"><td>役員借入金</td><td>404,493</td></tr>
+      <tr class="total"><td>負債の部合計</td><td>533,902</td></tr>
+    </table>
+  </div>
+
+  <div class="bs-section">
+    <div class="bs-section-title">純資産の部</div>
+    <table class="bs-table">
+      <tr><th>科目</th><th>金額</th></tr>
+      <tr class="subtotal"><td>【株主資本】</td><td>2,037,654</td></tr>
+      <tr class="indent1"><td>資本金</td><td>3,000,000</td></tr>
+      <tr class="indent1"><td>利益剰余金</td><td class="negative">△ 962,346</td></tr>
+      <tr class="indent2"><td>その他利益剰余金</td><td class="negative">△ 962,346</td></tr>
+      <tr class="indent2"><td>繰越利益剰余金</td><td class="negative">△ 962,346</td></tr>
+      <tr class="indent2"><td>（うち当期純損失）</td><td class="negative">△ 962,346</td></tr>
+      <tr class="total"><td>純資産の部合計</td><td>2,037,654</td></tr>
+    </table>
+  </div>
+
+  <div class="bs-section">
+    <table class="bs-table">
+      <tr class="total"><td>負債・純資産の部合計</td><td>2,571,556</td></tr>
+    </table>
+  </div>
+
+  <div class="legal-note">
+    <p>事業年度：2025年4月1日 〜 2026年3月31日</p>
+    <p>本公告は、会社法第440条第3項の規定に基づき、定時株主総会終結後遅滞なく掲載するものです。</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-bottom">
+    <p>© 2025 Activitage Inc. All rights reserved.</p>
+    <p>さいたま市大宮区桜木町2丁目3番地 大宮マルイ7階</p>
+  </div>
+</footer>
+</body>
+</html>

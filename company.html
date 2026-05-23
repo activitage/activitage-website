@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会社概要 | アクティヴィテージ株式会社</title>
+<meta name="description" content="アクティヴィテージ株式会社の会社概要。設立2025年5月、さいたま市大宮区。代表取締役 田中耕太郎。">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #FF6B60; --rose-light: #fff0ef; --rose-dark: #d94f45;
+    --white: #ffffff; --gray-50: #fafafa; --gray-100: #f4f4f4;
+    --gray-200: #e8e8e8; --gray-500: #9a9a9a; --gray-700: #4a4a4a; --gray-900: #1a1a1a;
+    --font: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
+    --nav-h: 60px; --px: clamp(1rem, 5vw, 2rem); --max-w: 1100px;
+  }
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font); color: var(--gray-900); background: var(--white); line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  img { max-width: 100%; display: block; } a { text-decoration: none; }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: var(--nav-h); background: rgba(255,255,255,0.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--gray-200); padding: 0 var(--px); display: flex; align-items: center; justify-content: space-between; }
+  .nav-logo img { height: 28px; }
+  .nav-links { display: flex; gap: clamp(1rem, 3vw, 2rem); list-style: none; align-items: center; }
+  .nav-links a { color: var(--gray-700); font-size: 0.875rem; letter-spacing: 0.03em; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--rose); }
+  .nav-cta { background: var(--rose) !important; color: var(--white) !important; padding: 0.45rem 1.1rem; border-radius: 24px; font-size: 0.8rem !important; }
+  .nav-cta:hover { background: var(--rose-dark) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; border: none; background: none; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--gray-900); transition: transform 0.3s, opacity 0.3s; }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mobile-menu { display: none; position: fixed; top: var(--nav-h); left: 0; right: 0; background: var(--white); border-bottom: 1px solid var(--gray-200); padding: 1.5rem var(--px); z-index: 190; flex-direction: column; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: var(--gray-700); font-size: 1rem; padding: 0.9rem 0; border-bottom: 1px solid var(--gray-100); transition: color 0.2s; }
+  .mobile-menu a:last-child { border-bottom: none; }
+  .mobile-menu a:hover { color: var(--rose); }
+  .mobile-menu .m-cta { margin-top: 1rem; background: var(--rose); color: var(--white) !important; text-align: center; border-radius: 28px; padding: 0.75rem 1.5rem !important; border-bottom: none !important; }
+
+  .page-header { padding: calc(var(--nav-h) + 4rem) var(--px) 3.5rem; background: linear-gradient(150deg, var(--white) 55%, var(--rose-light) 100%); }
+  .page-header-inner { max-width: var(--max-w); margin: 0 auto; }
+  .breadcrumb { font-size: 0.75rem; color: var(--gray-500); margin-bottom: 1rem; display: flex; gap: 0.4rem; align-items: center; }
+  .breadcrumb a { color: var(--gray-500); transition: color 0.2s; }
+  .breadcrumb a:hover { color: var(--rose); }
+  .page-label { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.6rem; }
+  .page-title { font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 1rem; }
+  .page-lead { font-size: clamp(0.9rem, 2vw, 1rem); color: var(--gray-700); line-height: 1.85; max-width: 540px; }
+
+  /* COMPANY TABLE */
+  .company-section { padding: clamp(3.5rem, 8vw, 6rem) var(--px); }
+  .section-inner { max-width: var(--max-w); margin: 0 auto; }
+  .section-label { font-size: 0.72rem; letter-spacing: 0.14em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.6rem; }
+  .section-title { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.01em; margin-bottom: 2.5rem; }
+
+  .company-table { width: 100%; border-collapse: collapse; }
+  .company-table tr { border-bottom: 1px solid var(--gray-200); }
+  .company-table tr:first-child { border-top: 1px solid var(--gray-200); }
+  .company-table th {
+    width: clamp(100px, 22%, 180px);
+    padding: 1.25rem 1rem 1.25rem 0;
+    font-size: 0.82rem; font-weight: 500;
+    color: var(--gray-500); text-align: left;
+    vertical-align: top; white-space: nowrap;
+  }
+  .company-table td { padding: 1.25rem 0; font-size: 0.92rem; color: var(--gray-900); line-height: 1.75; }
+  .company-table td a { color: var(--rose); }
+  .company-table td a:hover { text-decoration: underline; }
+
+  /* MISSION */
+  .mission-section { background: var(--gray-50); padding: clamp(3.5rem, 8vw, 6rem) var(--px); }
+  .mission-inner { max-width: var(--max-w); margin: 0 auto; }
+  .mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+  .mission-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 12px; padding: 1.75rem 1.5rem; }
+  .mission-card-label { font-size: 0.68rem; letter-spacing: 0.12em; color: var(--rose); text-transform: uppercase; margin-bottom: 0.6rem; }
+  .mission-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.6rem; line-height: 1.4; }
+  .mission-card p { font-size: 0.85rem; color: var(--gray-500); line-height: 1.8; }
+
+  /* CONTACT */
+  .contact-section { padding: clamp(3.5rem, 8vw, 6rem) var(--px); }
+  .contact-inner { max-width: 680px; margin: 0 auto; }
+  .contact-box { background: var(--rose-light); border-radius: 16px; padding: clamp(2rem, 5vw, 3rem); text-align: center; }
+  .contact-box h2 { font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 700; margin-bottom: 0.75rem; }
+  .contact-box p { font-size: clamp(0.875rem, 2vw, 0.95rem); color: var(--gray-700); line-height: 1.85; margin-bottom: 2rem; }
+  .contact-mail { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--rose); color: var(--white); padding: 0.85rem 2rem; border-radius: 32px; font-size: 0.9rem; font-weight: 600; letter-spacing: 0.04em; transition: background 0.2s, transform 0.2s; }
+  .contact-mail:hover { background: var(--rose-dark); transform: translateY(-2px); }
+  .contact-note { font-size: 0.78rem; color: var(--gray-500); margin-top: 1rem; }
+
+  footer { background: var(--gray-900); padding: clamp(2.5rem, 6vw, 3.5rem) var(--px) 1.75rem; }
+  .footer-top { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 4rem); padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.07); margin-bottom: 1.5rem; align-items: start; }
+  .footer-logo img { height: 24px; filter: brightness(0) invert(1); opacity: 0.75; margin-bottom: 0.75rem; }
+  .footer-logo p { font-size: 0.78rem; color: rgba(255,255,255,0.5); line-height: 1.7; max-width: 240px; }
+  .footer-links { display: flex; gap: clamp(1.5rem, 4vw, 3rem); }
+  .footer-col h4 { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 0.85rem; }
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: 0.5rem; }
+  .footer-col a { color: rgba(255,255,255,0.55); font-size: 0.85rem; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--rose); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-size: 0.75rem; color: rgba(255,255,255,0.35); }
+
+  .fade-in { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .footer-top { grid-template-columns: 1fr; }
+    .footer-links { flex-wrap: wrap; gap: 1.5rem; }
+    .company-table th { width: 90px; font-size: 0.78rem; }
+    .company-table td { font-size: 0.88rem; }
+  }
+  @media (max-width: 480px) {
+    .company-table { display: block; }
+    .company-table tr { display: block; padding: 1rem 0; border-bottom: 1px solid var(--gray-200); }
+    .company-table tr:first-child { border-top: 1px solid var(--gray-200); }
+    .company-table th { display: block; width: 100%; padding: 0 0 0.3rem; color: var(--rose); font-size: 0.72rem; letter-spacing: 0.08em; }
+    .company-table td { display: block; padding: 0; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html"><img src="logo.png" alt="activitage"></a>
+  <ul class="nav-links">
+    <li><a href="services.html">サービス</a></li>
+    <li><a href="company.html" class="active">会社概要</a></li>
+    <li><a href="ir/epub/index.html">電子公告</a></li>
+    <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="services.html">サービス</a>
+  <a href="company.html">会社概要</a>
+  <a href="ir/epub/index.html">電子公告</a>
+  <a href="#contact" class="m-cta">お問い合わせ</a>
+</div>
+
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="breadcrumb"><a href="index.html">HOME</a> <span>›</span> <span>会社概要</span></div>
+    <p class="page-label">Company</p>
+    <h1 class="page-title">会社概要</h1>
+    <p class="page-lead">アクティヴィテージ株式会社について。</p>
+  </div>
+</div>
+
+<!-- 会社概要 -->
+<section class="company-section">
+  <div class="section-inner">
+    <p class="section-label fade-in">Company Profile</p>
+    <h2 class="section-title fade-in">会社情報</h2>
+    <table class="company-table fade-in">
+      <tr><th>会社名</th><td>アクティヴィテージ株式会社（Activitage Inc.）</td></tr>
+      <tr><th>設立</th><td>2025年5月9日</td></tr>
+      <tr><th>代表者</th><td>代表取締役　田中耕太郎</td></tr>
+      <tr><th>資本金</th><td>3,000,000円（300万円）</td></tr>
+      <tr><th>所在地</th><td>〒330-0854<br>埼玉県さいたま市大宮区桜木町2丁目3番地 大宮マルイ7階</td></tr>
+      <tr><th>事業内容</th><td>
+        ・部活動支援・スポーツ指導に関する企画、運営およびコンサルティング<br>
+        ・店舗企画・プロデュースおよびマーケティング支援
+      </td></tr>
+      <tr><th>公告方法</th><td>電子公告（<a href="ir/epub/index.html">電子公告ページ</a>）</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ミッション -->
+<section class="mission-section">
+  <div class="mission-inner">
+    <p class="section-label fade-in">Mission &amp; Vision</p>
+    <h2 class="section-title fade-in">私たちの想い</h2>
+    <div class="mission-grid">
+      <div class="mission-card fade-in">
+        <p class="mission-card-label">Company Name</p>
+        <h3>「活動が集まる場所」をつくる</h3>
+        <p>社名はActive（活動）と、場所・集合を表す接尾辞 -age を組み合わせた造語です。あらゆる活動が集まり、つながり、広がっていく場所をつくることが、私たちの原点です。</p>
+      </div>
+      <div class="mission-card fade-in" style="transition-delay:0.1s">
+        <p class="mission-card-label">Origin</p>
+        <h3>部活動の地域移行から生まれた</h3>
+        <p>学校部活動の地域移行という大きな変化の中で、子どもたちが継続してスポーツに関われる環境をつくりたい——その思いが、アクティヴィテージ設立の出発点です。</p>
+      </div>
+      <div class="mission-card fade-in" style="transition-delay:0.2s">
+        <p class="mission-card-label">Approach</p>
+        <h3>現場に入り、ともに動く</h3>
+        <p>提案だけでなく、実行まで伴走します。学校・地域・店舗、それぞれの現場に深く入り込み、課題を肌で感じながら解決策を積み重ねていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- お問い合わせ -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-box fade-in">
+      <h2>お問い合わせ</h2>
+      <p>サービスに関するご質問、ご相談、お見積りなど、<br>まずはお気軽にメールにてお問い合わせください。<br>通常2営業日以内にご返信いたします。</p>
+      <a href="mailto:info@activitage.com" class="contact-mail">
+        ✉ info@activitage.com
+      </a>
+      <p class="contact-note">※お問い合わせフォームは準備中です。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="section-inner">
+    <div class="footer-top">
+      <div class="footer-logo">
+        <img src="logo.png" alt="activitage">
+        <p>活動が集まる場所を、地域につくる。<br>さいたま市大宮区より、全国へ。</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#bukatsu">BukatsuHELP</a></li>
+            <li><a href="services.html#tempo">TempoHELP</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="ir/epub/index.html">電子公告</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Activitage Inc. All rights reserved.</p>
+      <p>さいたま市大宮区桜木町2丁目3番地 大宮マルイ7階</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); mobileMenu.classList.toggle('open'); });
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hamburger.classList.remove('open'); mobileMenu.classList.remove('open'); }));
+const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
